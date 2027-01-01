@@ -24,4 +24,6 @@ I built and ran a multiplayer winter neighborhood where strangers can roll snowb
 
 I joined an early-stage startup as an early backend engineer. I helped launch new products, worked with product and design to decide what to build next, and kept services running after release. I like to ship a small first version, see how people use it, and use what I learn to decide what to improve.
 
+[Engineering portfolio (PDF)](./kim-youngho-engineering-portfolio.pdf)
+
 [LinkedIn](https://www.linkedin.com/in/yhkim95/) | [Threads](https://www.threads.com/@ai.builder.zip) | [Instagram](https://www.instagram.com/ai.builder.zip/)
